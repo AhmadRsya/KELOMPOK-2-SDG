@@ -1,4 +1,4 @@
-# KELOMPOK-2-SDG
+# KELOMPOK-2-SDGS
 Ahmad Raisya Al Iqsan	: 264311032
 
 Anatasya Silvia Monica	: 264311037
