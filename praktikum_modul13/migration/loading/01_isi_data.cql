@@ -1,5 +1,4 @@
 -- Memasukkan 6 laporan latihan (101 - 106)
--- Nama kelurahan dan kecamatan ditulis di tiap baris (denormalisasi)
 USE airkita_db;
 
 INSERT INTO laporan_by_kelurahan (id_wilayah, tanggal_lapor, id_laporan, kelurahan, kecamatan, status)
